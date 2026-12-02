@@ -1,13 +1,18 @@
+
+
+ 
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-<title>page title</title>
+    <meta charset="UTF-8">
+    <title>Mon premier site</title>
 </head>
 <body>
-
-<hl>This is a hearding</hl>
-<p>This is a paragraph.</p>
-
+    <h1> Bienvenue dans mon projet❤</h1>
+    <h2>Mon premier site HTML</h2>
+    <p>Bienvenue dans mon premier site web.</p>
+    <button>clique ici</button>
 </body>
 </html>
+
 <!-- Mon premier site HTML -->>? 
