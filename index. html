@@ -8,11 +8,18 @@
     <title>Mon premier site</title>
 </head>
 <body>
+
     <h1> Bienvenue dans mon projet❤</h1>
+
     <h2>Mon premier site HTML</h2>
-    <p>Bienvenue dans mon premier site web.</p>
+
+    <p>Bonjour ! je m'appelle Fenohery.</p>
+
+    <p>Bienvenue sur mon premier site web.</p>
+
     <button>clique ici</button>
+
 </body>
 </html>
 
-<!-- Mon premier site HTML -->>? 
+<!-- Mon premier site HTML -->?
