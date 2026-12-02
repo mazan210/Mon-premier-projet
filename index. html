@@ -1,3 +1,12 @@
-Bienvenu dans mon projet ! 
-mon premier site HTML.
-pour mon apprentissage de cybersécuroté.
+<! DOCTYPE html>
+<html>
+<head>
+<title>page</title>
+<heard>
+<body>
+
+<hl>This is a hearding</hl>
+<p>This is a paragraph.</p>
+
+<body>
+</html>
