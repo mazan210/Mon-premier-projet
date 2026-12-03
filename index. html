@@ -3,20 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <title>Mon premier site</title>
+
+    <stile>
+        Body {
+            backgroud-color:black;
+            color: wite;
+            text-align:ceter;
+            font-family:Arial;
+
+       }
+       
+       h1  {
+         color:cyan;
+       }  
+
+       p {  
+          color:yellow;
+
+       } 
+
+       button {
+           backgroud-color:bleu;
+           color:write;
+           padding: 15xp;
+       } 
+   </style>
 </head>
+
 <body>
 
-    <h1>Bienvenue dans mon projet❤</h1>
+    <h1>Bienvenue sur mon site !</h1>
 
-    <h2>Mon premier projet HATML</h2>
+    <p>je suis développeur web.</p>
 
-    <p>Bonjour ! je m'appelle Fenohery.</p>
-
-    <p>Bienvenue sur mon premier site we.</p>
-
-    <button>clique ici</button>
-
+    <button>clique  ici</button>
 </body>
 </html>
-
-<!-- Mon premier site HTML -->
