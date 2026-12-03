@@ -7,8 +7,8 @@
     <stile>
         Body {
             backgroud-color:black;
-            color: wite;
-            text-align:ceter;
+            color: white;
+            text-align:center;
             font-family:Arial;
 
        }
@@ -23,8 +23,8 @@
        } 
 
        button {
-           backgroud-color:bleu;
-           color:write;
+           backgroud-color:blue;
+           color:white;
            padding: 15xp;
        } 
    </style>
